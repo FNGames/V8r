@@ -5,5 +5,7 @@
     "num": {
       "type": "number"
     }
-  }
+  },
+  "required": ["num"],
+  "additionalProperties": false
 }
