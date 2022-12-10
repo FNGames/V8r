@@ -1,0 +1,10 @@
+{
+  "type": "object",
+  "properties": {
+    "num": {
+      "type": "number"
+    }
+  },
+  "required": ["num"],
+  "additionalProperties": false
+}
